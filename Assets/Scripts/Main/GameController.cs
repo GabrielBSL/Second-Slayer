@@ -49,10 +49,12 @@ public class GameController : MonoBehaviour
 
     private void Update()
     {
-        
+        if (!countdownStarted || !CanCountdown)
+        {
+            return;
+        }
 
         TotalTime += Time.deltaTime;
-        print(TotalTime);
 
         timeRemaing = Mathf.Max(timeRemaing - Time.deltaTime, 0);
         int timeToInt = Mathf.FloorToInt(timeRemaing);

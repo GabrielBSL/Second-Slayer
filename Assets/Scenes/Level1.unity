@@ -16251,29 +16251,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4775680890890033431, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4775680890890033431, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4775680890890033431, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4775680890890033431, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4775680890890033431, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 4775680890890033431, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -200
+    - target: {fileID: 4775680890890033430, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
