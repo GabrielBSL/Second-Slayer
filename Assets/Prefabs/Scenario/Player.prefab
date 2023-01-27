@@ -187,7 +187,7 @@ MonoBehaviour:
   maxHoldTime: 0.25
   gravityForce: 3
   gravityForceOnFalling: 5
-  airJumps: 1
+  airJumps: 2
   dashTime: 0.15
   dashVelocity: 20
   dashDelay: 0.75
