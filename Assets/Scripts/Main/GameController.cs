@@ -140,7 +140,7 @@ public class GameController : MonoBehaviour
 
     //Contexto:
     //0 = recarregar cena
-    //1 - carregar próxima cena
+    //1 - carregar prï¿½xima cena
     //2 - carregar menu
     public void LoadSceneByIndex(int sceneContext)
     {

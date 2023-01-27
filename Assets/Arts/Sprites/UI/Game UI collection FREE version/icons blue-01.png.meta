@@ -1,0 +1,1706 @@
+fileFormatVersion: 2
+guid: 2d0896668e088cc468d01e4fe243e645
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: icons blue-01_0
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 7420
+        width: 443
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e0a2ba25c715f4d82e82ac769011b3
+      internalID: 1682044633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_1
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 7421
+        width: 435
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c548316c07693d54da47e355347516d6
+      internalID: -392591794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_2
+      rect:
+        serializedVersion: 2
+        x: 4145
+        y: 7510
+        width: 223
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a29e3dc5c7a77a4dbee8973b3b2e31e
+      internalID: -90568718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_3
+      rect:
+        serializedVersion: 2
+        x: 4967
+        y: 7522
+        width: 69
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efaba779eab07604d919b86f4b369fa6
+      internalID: -1410045051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_4
+      rect:
+        serializedVersion: 2
+        x: 5809
+        y: 7420
+        width: 256
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af6574d13c4f0f4699b6236be5cfd6d
+      internalID: 1496699097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_5
+      rect:
+        serializedVersion: 2
+        x: 6078
+        y: 7473
+        width: 73
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d72d98fc7a5dcb4cbd1bc6d0dae431d
+      internalID: 1761455509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_6
+      rect:
+        serializedVersion: 2
+        x: 4210
+        y: 7420
+        width: 69
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50397222390568b4cafb5c1311363645
+      internalID: -323890465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_7
+      rect:
+        serializedVersion: 2
+        x: 4967
+        y: 7420
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af21254cd8a4bf04bb572bb867f0ce96
+      internalID: 1389637150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_8
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 6574
+        width: 431
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6422751b72c00b044acd16dcfb220604
+      internalID: -1070443326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_9
+      rect:
+        serializedVersion: 2
+        x: 3298
+        y: 6574
+        width: 309
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5af43e9a27dbd45ac37b96003d489f
+      internalID: -746096657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_10
+      rect:
+        serializedVersion: 2
+        x: 4112
+        y: 6574
+        width: 289
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6c0db7320c04e418525e537b19bd48
+      internalID: -1640133416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_11
+      rect:
+        serializedVersion: 2
+        x: 4816
+        y: 6835
+        width: 435
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15d6830d8897c0448a250515604df7c2
+      internalID: -901746333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_12
+      rect:
+        serializedVersion: 2
+        x: 5736
+        y: 6574
+        width: 415
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 457efec0a8fcd9646a65e41431705adf
+      internalID: -2046193021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_13
+      rect:
+        serializedVersion: 2
+        x: 4816
+        y: 6704
+        width: 435
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16f7b238a6ac9144fa7bbf2305d80a82
+      internalID: -396571468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_14
+      rect:
+        serializedVersion: 2
+        x: 4816
+        y: 6574
+        width: 435
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc5e5ac1c73b9449a605b0f013c54e9
+      internalID: 384494330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_15
+      rect:
+        serializedVersion: 2
+        x: 4124
+        y: 5972
+        width: 269
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a27ec02cf82c8146a4b74e7322d326d
+      internalID: -728813062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_16
+      rect:
+        serializedVersion: 2
+        x: 4975
+        y: 5927
+        width: 32
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b8b1e0edf975d74298fd273232c8b94
+      internalID: 2111725272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_17
+      rect:
+        serializedVersion: 2
+        x: 5020
+        y: 5972
+        width: 32
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9632d25625c180b42ab3eb601bff850e
+      internalID: -1129293676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_18
+      rect:
+        serializedVersion: 2
+        x: 5060
+        y: 5927
+        width: 37
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 532d097bd54ee9445a3c63d801ce3c03
+      internalID: 1485131925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_19
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 5809
+        width: 256
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8647c43213fa39847822ab78d1c55b68
+      internalID: -872350809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_20
+      rect:
+        serializedVersion: 2
+        x: 2419
+        y: 5650
+        width: 254
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9b02efbfd530840a61a973d231d01b
+      internalID: -532188679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_21
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 5650
+        width: 252
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073d06a0abb73d446ad639bce4879af5
+      internalID: 1801405082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_22
+      rect:
+        serializedVersion: 2
+        x: 3441
+        y: 5809
+        width: 252
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9694ea9450dc81e449c0fe6ec5406a70
+      internalID: 1900329576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_23
+      rect:
+        serializedVersion: 2
+        x: 4198
+        y: 5699
+        width: 35
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 951a2aadec6c187478fa90293fb05ae9
+      internalID: -1636045733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_24
+      rect:
+        serializedVersion: 2
+        x: 4242
+        y: 5650
+        width: 33
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1444942b623692345967cac788896e0a
+      internalID: -294722502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_25
+      rect:
+        serializedVersion: 2
+        x: 4283
+        y: 5699
+        width: 37
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0dd6ca8c079d06439817207f1476e20
+      internalID: -1389735560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_26
+      rect:
+        serializedVersion: 2
+        x: 4902
+        y: 5650
+        width: 268
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a97787dfa1175ea4bb3eab581d0718ea
+      internalID: 256953382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_27
+      rect:
+        serializedVersion: 2
+        x: 5711
+        y: 5650
+        width: 257
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda634f1be407124d9432f7feea58f47
+      internalID: 125744459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_28
+      rect:
+        serializedVersion: 2
+        x: 5992
+        y: 5691
+        width: 159
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214e6d59d1909a64a9cd65fd90abc581
+      internalID: 2073454548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_29
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 5768
+        width: 252
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ee48aa4d7b94ef4b8fd9f5517c1666e
+      internalID: -1300908489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_30
+      rect:
+        serializedVersion: 2
+        x: 3489
+        y: 5768
+        width: 253
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6a669aa04bca447b5a74b3a8633e1a
+      internalID: 374208990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_31
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 5724
+        width: 256
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d95972a2fb89b134ca3906dbdbf3deb7
+      internalID: 52701319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_32
+      rect:
+        serializedVersion: 2
+        x: 3441
+        y: 5724
+        width: 252
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f6fd4ccee9ace4eba219da5df652e0
+      internalID: 1227464255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_33
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 4824
+        width: 49
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31db9b69c0c286047b7654fbb981965d
+      internalID: 1049595891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_34
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 4824
+        width: 49
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e00f83468c3756429af927bbe77f08f
+      internalID: 749581357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_35
+      rect:
+        serializedVersion: 2
+        x: 3201
+        y: 4824
+        width: 402
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8e38c81a6a8c2b42b29d9ebdfe02225
+      internalID: 1949507850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_36
+      rect:
+        serializedVersion: 2
+        x: 3990
+        y: 4824
+        width: 525
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e827c21692870346a984a9ba7d823a0
+      internalID: -338169127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_37
+      rect:
+        serializedVersion: 2
+        x: 4836
+        y: 4824
+        width: 330
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb9263ddcafc3454980a91e9cf400974
+      internalID: 1841540969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_38
+      rect:
+        serializedVersion: 2
+        x: 5170
+        y: 4840
+        width: 45
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ddf80017af47b4895f2ef2abcead0c
+      internalID: -1510580147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_39
+      rect:
+        serializedVersion: 2
+        x: 5772
+        y: 4840
+        width: 45
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c808cff7662ac419bb92cb8e1fd42e
+      internalID: 72944443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_40
+      rect:
+        serializedVersion: 2
+        x: 5821
+        y: 4824
+        width: 330
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b16af5b13477444d8e2eb45a4bbb9e7
+      internalID: 1949738199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_41
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 4023
+        width: 354
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db3ed0a72e8e52469a285bd2d27cc80
+      internalID: -687218416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_42
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 4356
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b9370d225cf5240b72032c85ec2e5a
+      internalID: 708298238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_43
+      rect:
+        serializedVersion: 2
+        x: 4071
+        y: 4023
+        width: 350
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c691ccb3a71494aa8bdef3c1fdde03
+      internalID: 1971330177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_44
+      rect:
+        serializedVersion: 2
+        x: 4820
+        y: 4255
+        width: 344
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2131e48a4f3ed91409a9e160de56d7be
+      internalID: 868858611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_45
+      rect:
+        serializedVersion: 2
+        x: 5805
+        y: 4255
+        width: 342
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07a8cfa933c73944b39eeef5b7029b4
+      internalID: -1450535113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_46
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 4023
+        width: 69
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e336165faf53044ea7141f1b368be0d
+      internalID: -750156942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_47
+      rect:
+        serializedVersion: 2
+        x: 4820
+        y: 4023
+        width: 342
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38102387af0f54b4f9821295b0293a97
+      internalID: 629091045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_48
+      rect:
+        serializedVersion: 2
+        x: 4820
+        y: 4141
+        width: 342
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85990b733b107a44ca8f5576b345428e
+      internalID: -541492292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_49
+      rect:
+        serializedVersion: 2
+        x: 5805
+        y: 4023
+        width: 342
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff416bdfdd098044a58a78c76c48a63
+      internalID: -1834748255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_50
+      rect:
+        serializedVersion: 2
+        x: 5805
+        y: 4141
+        width: 342
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a67cc3cf24f00934c8e684460e5c9b19
+      internalID: -1298300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_51
+      rect:
+        serializedVersion: 2
+        x: 2096
+        y: 3091
+        width: 189
+        height: 488
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd53c6bbfde6450498c7f2c1e3a37ea0
+      internalID: -2137151861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_52
+      rect:
+        serializedVersion: 2
+        x: 3229
+        y: 3095
+        width: 431
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9d8d50a42bac046a532a5f5d2d30c5
+      internalID: -515349131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_53
+      rect:
+        serializedVersion: 2
+        x: 4006
+        y: 3095
+        width: 537
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e7131c7bc57d644bbdf383dcd86b0ef
+      internalID: 2032412377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_54
+      rect:
+        serializedVersion: 2
+        x: 4780
+        y: 3091
+        width: 423
+        height: 504
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0229b62918de5ab49a77c19199924145
+      internalID: 1205629741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_55
+      rect:
+        serializedVersion: 2
+        x: 5654
+        y: 3091
+        width: 497
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219f81c1c3d64c04aaa84a105c1806cb
+      internalID: 915028001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_56
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 2240
+        width: 561
+        height: 590
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92a1892f71e786043ab914ed2db66caa
+      internalID: 571934903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_57
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 2240
+        width: 570
+        height: 558
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03aaee08c372864f9cb5e5d730328f9
+      internalID: -2106104814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_58
+      rect:
+        serializedVersion: 2
+        x: 4116
+        y: 2240
+        width: 403
+        height: 480
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7dc02dca704224681f9ad1cd36cb9a
+      internalID: -142840489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_59
+      rect:
+        serializedVersion: 2
+        x: 4845
+        y: 2240
+        width: 415
+        height: 521
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811718243586d7248ab2f3bc26ddf182
+      internalID: 1880283001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_60
+      rect:
+        serializedVersion: 2
+        x: 5638
+        y: 2240
+        width: 513
+        height: 476
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f66bf889cb964142af406dd9a00462b
+      internalID: 723033009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_61
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 1430
+        width: 390
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 752b64a9a24aa624b96358921d7e1abf
+      internalID: -1913743601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_62
+      rect:
+        serializedVersion: 2
+        x: 3229
+        y: 1430
+        width: 346
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2016f2c84ec01744a9d02e787e66dd16
+      internalID: 885251755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_63
+      rect:
+        serializedVersion: 2
+        x: 4059
+        y: 1430
+        width: 444
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6232c53522eeee84b891f5963a679d1d
+      internalID: 575843784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_64
+      rect:
+        serializedVersion: 2
+        x: 4739
+        y: 1561
+        width: 561
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61e02528c394f5b4096ef6443d53105d
+      internalID: -1688962575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_65
+      rect:
+        serializedVersion: 2
+        x: 5740
+        y: 1430
+        width: 411
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee943312a4975344b4f63ccffbc5b83
+      internalID: -318936890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_66
+      rect:
+        serializedVersion: 2
+        x: 4877
+        y: 1430
+        width: 126
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e514fe843cc9774eb76af4c0176d500
+      internalID: -671226974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_67
+      rect:
+        serializedVersion: 2
+        x: 5060
+        y: 1430
+        width: 126
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ddf41edc053bf4fb18745bba575dd0
+      internalID: 1245573544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_68
+      rect:
+        serializedVersion: 2
+        x: 2098
+        y: 629
+        width: 484
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da80a6b58114814d8a74fd097c6c8b8
+      internalID: 394124364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_69
+      rect:
+        serializedVersion: 2
+        x: 3078
+        y: 629
+        width: 652
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b6408027c073b545a8400bd430921b0
+      internalID: -1150633135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_70
+      rect:
+        serializedVersion: 2
+        x: 4023
+        y: 775
+        width: 516
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f056c7841a186dc4d89c74bbdece3923
+      internalID: 729476582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icons blue-01_71
+      rect:
+        serializedVersion: 2
+        x: 4861
+        y: 608
+        width: 329
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8efd8639407b2984a8300d9b79d300e0
+      internalID: -1815231415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      icons blue-01_65: -318936890
+      icons blue-01_28: 2073454548
+      icons blue-01_54: 1205629741
+      icons blue-01_55: 915028001
+      icons blue-01_2: -90568718
+      icons blue-01_67: 1245573544
+      icons blue-01_18: 1485131925
+      icons blue-01_57: -2106104814
+      icons blue-01_9: -746096657
+      icons blue-01_63: 575843784
+      icons blue-01_69: -1150633135
+      icons blue-01_12: -2046193021
+      icons blue-01_14: 384494330
+      icons blue-01_71: -1815231415
+      icons blue-01_11: -901746333
+      icons blue-01_13: -396571468
+      icons blue-01_20: -532188679
+      icons blue-01_46: -750156942
+      icons blue-01_5: 1761455509
+      icons blue-01_30: 374208990
+      icons blue-01_68: 394124364
+      icons blue-01_38: -1510580147
+      icons blue-01_4: 1496699097
+      icons blue-01_10: -1640133416
+      icons blue-01_24: -294722502
+      icons blue-01_31: 52701319
+      icons blue-01_45: -1450535113
+      icons blue-01_29: -1300908489
+      icons blue-01_1: -392591794
+      icons blue-01_3: -1410045051
+      icons blue-01_53: 2032412377
+      icons blue-01_59: 1880283001
+      icons blue-01_21: 1801405082
+      icons blue-01_25: -1389735560
+      icons blue-01_43: 1971330177
+      icons blue-01_48: -541492292
+      icons blue-01_66: -671226974
+      icons blue-01_52: -515349131
+      icons blue-01_15: -728813062
+      icons blue-01_6: -323890465
+      icons blue-01_16: 2111725272
+      icons blue-01_60: 723033009
+      icons blue-01_40: 1949738199
+      icons blue-01_17: -1129293676
+      icons blue-01_27: 125744459
+      icons blue-01_47: 629091045
+      icons blue-01_70: 729476582
+      icons blue-01_58: -142840489
+      icons blue-01_23: -1636045733
+      icons blue-01_37: 1841540969
+      icons blue-01_64: -1688962575
+      icons blue-01_26: 256953382
+      icons blue-01_35: 1949507850
+      icons blue-01_44: 868858611
+      icons blue-01_39: 72944443
+      icons blue-01_0: 1682044633
+      icons blue-01_8: -1070443326
+      icons blue-01_34: 749581357
+      icons blue-01_36: -338169127
+      icons blue-01_56: 571934903
+      icons blue-01_7: 1389637150
+      icons blue-01_62: 885251755
+      icons blue-01_32: 1227464255
+      icons blue-01_51: -2137151861
+      icons blue-01_49: -1834748255
+      icons blue-01_42: 708298238
+      icons blue-01_33: 1049595891
+      icons blue-01_22: 1900329576
+      icons blue-01_50: -1298300196
+      icons blue-01_61: -1913743601
+      icons blue-01_19: -872350809
+      icons blue-01_41: -687218416
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
