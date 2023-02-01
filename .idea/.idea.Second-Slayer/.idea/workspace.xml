@@ -3,7 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="18e1df15-a320-40ba-a3a8-d90329256c50" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Second-Slayer/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Second-Slayer/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Scenario/Player/PlayerAttack.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Scenario/Player/PlayerAttack.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Interface/PanelInterface.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Interface/PanelInterface.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,7 +81,9 @@
       <workItem from="1675285333440" duration="556000" />
       <workItem from="1675285916769" duration="368000" />
       <workItem from="1675286306502" duration="159000" />
-      <workItem from="1675286498036" duration="302000" />
+      <workItem from="1675286498036" duration="578000" />
+      <workItem from="1675287683637" duration="34000" />
+      <workItem from="1675288161546" duration="162000" />
     </task>
     <servers />
   </component>
