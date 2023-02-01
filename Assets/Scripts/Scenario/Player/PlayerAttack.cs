@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerAttack : MonoBehaviour
 {
-    public PlayerController controller { get; set; }
+    public PlayerController controller {get; set;}
 
     [Header("Melee")]
     [SerializeField] private float meleeDamage;
