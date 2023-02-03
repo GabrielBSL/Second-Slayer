@@ -1650,7 +1650,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Level Completed!
+  m_text: Level Completed!!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a2c824030357520408987975053ab871, type: 2}
   m_sharedMaterial: {fileID: -5092683438523434585, guid: a2c824030357520408987975053ab871, type: 2}
