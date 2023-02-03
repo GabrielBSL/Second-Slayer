@@ -17,7 +17,7 @@ using UnityEngine.InputSystem.Utilities;
 
 public partial class @PlayerInputs : IInputActionCollection2, IDisposable
 {
-    public InputActionAsset asset { get; }
+    public InputActionAsset asset {get;}
     public @PlayerInputs()
     {
         asset = InputActionAsset.FromJson(@"{
