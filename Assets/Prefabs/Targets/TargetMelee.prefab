@@ -103,7 +103,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.6084186
+  m_Radius: 0.52
 --- !u!95 &1782030899384370805
 Animator:
   serializedVersion: 4
