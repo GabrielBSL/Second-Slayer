@@ -12,6 +12,6 @@ public class Spike : MonoBehaviour
         }
 
         collision.TryGetComponent(out IHittable hittable);
-        hittable.ReceiveHit(1, AttackType.melee);
+        hittable.ReceiveHit(10, AttackType.melee);
     }
 }
