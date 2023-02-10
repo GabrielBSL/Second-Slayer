@@ -13621,7 +13621,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc0cad5d0723203489b7d397119d501c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timeObject: {fileID: 1478489782}
+  timeObject: {fileID: 1303984839}
   animationTime: 2
   delayToStartAnimation: 1
 --- !u!4 &914672985
@@ -14042,6 +14042,11 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!224 &1303984839 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1556998039037884005, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
+  m_PrefabInstance: {fileID: 4775680892016257522}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1318993129
 GameObject:
   m_ObjectHideFlags: 0
@@ -14215,7 +14220,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3122386666933403832, guid: 9308d81cfa3ff064385916bba752a179, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -15.06
+      value: -15
       objectReference: {fileID: 0}
     - target: {fileID: 3122386666933403832, guid: 9308d81cfa3ff064385916bba752a179, type: 3}
       propertyPath: m_LocalPosition.y
@@ -14255,11 +14260,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9308d81cfa3ff064385916bba752a179, type: 3}
---- !u!224 &1478489782 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 4775680890890033431, guid: ca3dd9b66dde0d54297c35e9da19e0c4, type: 3}
-  m_PrefabInstance: {fileID: 4775680892016257522}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2008573699
 GameObject:
   m_ObjectHideFlags: 0

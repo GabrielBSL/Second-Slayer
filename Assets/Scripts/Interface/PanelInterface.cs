@@ -36,7 +36,7 @@ public class PanelInterface : MonoBehaviour
             .setEaseOutCubic()
             .setOnUpdate((float value) =>
             {
-                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, value);
+                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,value);
             });
 
         LeanTween.value(0, originalHeight, transitionTime)
@@ -44,7 +44,7 @@ public class PanelInterface : MonoBehaviour
             .setEaseOutCubic()
             .setOnUpdate((float value) =>
             {
-                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, value);
+                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical,value);
             })
             .setOnComplete(() => {
                 canvasGroup.interactable = true;

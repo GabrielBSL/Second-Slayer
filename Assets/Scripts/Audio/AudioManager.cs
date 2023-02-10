@@ -8,7 +8,6 @@ public class AudioManager : MonoBehaviour
     public static AudioManager instance;
 
     public Sound[] sounds;
-
     private Dictionary<string, Sound> sfxs = new Dictionary<string, Sound>();
     private Dictionary<string, Sound> musics = new Dictionary<string, Sound>();
 
