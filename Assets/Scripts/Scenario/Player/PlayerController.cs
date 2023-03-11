@@ -19,7 +19,7 @@ public class PlayerController : MonoBehaviour
     public bool LockInputs = true;
     public bool IsAlive { get; private set; } = true;
 
-    private Rigidbody2D rigidbody2D;
+    private Rigidbody2D rb2d;
     private BoxCollider2D boxCollider2D;
     private Animator animator;
     private PlayerMovement playerMovement;
@@ -37,8 +37,8 @@ public class PlayerController : MonoBehaviour
 
     public Rigidbody2D Rigidbody2D
     {
-        get => rigidbody2D;
-        private set => rigidbody2D = value;
+        get => rb2d;
+        private set => rb2d = value;
     }
 
     public Animator Animator
@@ -78,7 +78,7 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         //Salva os componentes do personagens, para futuro acesso por outras classes.
-        TryGetComponent(out rigidbody2D);
+        TryGetComponent(out rb2d);
         TryGetComponent(out boxCollider2D);
         TryGetComponent(out animator);
 
@@ -244,9 +244,9 @@ public class PlayerController : MonoBehaviour
     {
         LockInputs = true;
         playerMovement.Lock = true;
-        rigidbody2D.velocity = Vector2.zero;
+        rb2d.velocity = Vector2.zero;
         playerMovement.ClearActions();
-        rigidbody2D.isKinematic = true;
+        rb2d.isKinematic = true;
     }
 
     //Animation Call
@@ -255,7 +255,7 @@ public class PlayerController : MonoBehaviour
         playerMovement.Lock = false;
         PlayerAnimation.SetCommonAnimationCycle();
         LockInputs = false;
-        rigidbody2D.isKinematic = false;
+        rb2d.isKinematic = false;
     }
 
     public void SetPlayerLock(bool value)

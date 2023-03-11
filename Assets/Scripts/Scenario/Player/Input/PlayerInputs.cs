@@ -17,7 +17,7 @@ using UnityEngine.InputSystem.Utilities;
 
 public partial class @PlayerInputs : IInputActionCollection2, IDisposable
 {
-    public InputActionAsset asset {get;}
+    public InputActionAsset asset { get; }
     public @PlayerInputs()
     {
         asset = InputActionAsset.FromJson(@"{
@@ -197,6 +197,28 @@ public partial class @PlayerInputs : IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
+                    ""id"": ""05bbd94c-41e1-4ec4-82d9-c0523637d99d"",
+                    ""path"": ""<Keyboard>/s"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Ranged"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""c3e38895-7fc8-4d56-acf3-c843552cb9b5"",
+                    ""path"": ""<Gamepad>/buttonNorth"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Ranged"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
                     ""id"": ""596bba73-de6d-4d9c-9de8-88154893669a"",
                     ""path"": ""<Keyboard>/d"",
                     ""interactions"": """",
@@ -214,17 +236,6 @@ public partial class @PlayerInputs : IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""groups"": """",
                     ""action"": ""Attack"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""05bbd94c-41e1-4ec4-82d9-c0523637d99d"",
-                    ""path"": ""<Keyboard>/s"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""Ranged"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }

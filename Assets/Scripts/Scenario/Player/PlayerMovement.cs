@@ -22,6 +22,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float jumpVelocity;
     [SerializeField] private float minHoldTime;
     [SerializeField] private float maxHoldTime;
+    [SerializeField] private float jumpSpamTime;
     [SerializeField] private float gravityForce;
     [SerializeField] private float gravityForceOnFalling;
     [SerializeField] private int airJumps;
@@ -39,6 +40,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float dashWaitingTime;
     [SerializeField] private float noGroundJumpTime;
     [SerializeField] private float reachingGroundJumpTime;
+
+    private float jumpSpamTimer;
 
     public class Condition
     {
@@ -75,6 +78,8 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        jumpSpamTimer -= Time.deltaTime;
+
         if (Lock)
         {
             return;
@@ -204,10 +209,12 @@ public class PlayerMovement : MonoBehaviour
         //Salva a informação de que o jogador está segurando o botão de pular ou não
         jumpHolded.condition = inputContext;
 
-        if (!inputContext)
+        if (!inputContext || jumpSpamTimer > 0)
         {
             return;
         }
+
+        jumpSpamTimer = jumpSpamTime;
 
         //Cria as variáveis que serão usadas para determinar o tempo de vida da ação e suas condições
         float actionTime;

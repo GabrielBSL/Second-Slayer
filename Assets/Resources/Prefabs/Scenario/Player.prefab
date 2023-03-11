@@ -42,6 +42,7 @@ GameObject:
   - component: {fileID: 3122386666933403832}
   - component: {fileID: 7289818798918800988}
   - component: {fileID: 2183168124487816742}
+  - component: {fileID: 8715979411671730931}
   - component: {fileID: 1228162939295800356}
   - component: {fileID: 6082964518308989133}
   - component: {fileID: 6098307885997607866}
@@ -145,6 +146,20 @@ Animator:
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &8715979411671730931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2568299368059779339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8f6a5cf2618fe547870cb646446cb7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objectSprite: {fileID: 7289818798918800988}
+  objectID: 0
 --- !u!114 &1228162939295800356
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -185,6 +200,7 @@ MonoBehaviour:
   jumpVelocity: 9
   minHoldTime: 0.05
   maxHoldTime: 0.25
+  jumpSpamTime: 0.2
   gravityForce: 3
   gravityForceOnFalling: 5
   airJumps: 2

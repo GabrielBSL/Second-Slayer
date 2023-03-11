@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 9074180421757317697}
   - component: {fileID: 9074180421757317698}
   - component: {fileID: 1266892705729214154}
+  - component: {fileID: 5246086869258183470}
   m_Layer: 6
   m_Name: Target
   m_TagString: Target
@@ -138,6 +139,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   vulnerability: 0000000001000000
   destroyPS: {fileID: 9079956173757793751}
+--- !u!114 &5246086869258183470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9074180421757317725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8f6a5cf2618fe547870cb646446cb7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objectSprite: {fileID: 9074180421757317724}
+  objectID: 1
 --- !u!1001 &4661344931513444731
 PrefabInstance:
   m_ObjectHideFlags: 0
