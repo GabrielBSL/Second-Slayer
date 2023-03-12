@@ -4,14 +4,14 @@ using UnityEngine;
 
 public class Spike : MonoBehaviour
 {
-    private void OnTriggerEnter2D(Collider2D collision)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (!collision.CompareTag("Player"))
+        if (!collision.collider.CompareTag("Player"))
         {
             return;
         }
 
-        collision.TryGetComponent(out IHittable hittable);
+        collision.collider.TryGetComponent(out IHittable hittable);
         hittable.ReceiveHit(10, AttackType.melee);
     }
 }

@@ -6,6 +6,11 @@ public class PlayerAnimation : MonoBehaviour
 {
     public PlayerController controller { get; set; }
 
+    [Header("ParticleEffects")]
+    [SerializeField] private ParticleSystem walkDirtPS;
+    [SerializeField] private ParticleSystem groundJumpDirtPS;
+    [SerializeField] private ParticleSystem airJumpDirtPS;
+
     [Header("Death")]
     [SerializeField] private GameObject deathParticleEffect;
 
@@ -58,6 +63,16 @@ public class PlayerAnimation : MonoBehaviour
     private void Start()
     {
         currentAnimationCoroutine = StartCoroutine(CommonAnimationCycle());
+    }
+
+    private void OnEnable()
+    {
+        controller.onJump += PlayJumpParticles;
+    }
+    private void OnDisable()
+    {
+        controller.onJump += PlayJumpParticles;
+        LeanTween.cancelAll();
     }
 
     private void FixedUpdate()
@@ -229,4 +244,21 @@ public class PlayerAnimation : MonoBehaviour
     {
         Instantiate(deathParticleEffect, transform.position, Quaternion.identity);
     }
+
+    //Animation call
+    public void PlayDirtParticle()
+    {
+        walkDirtPS.Play();
+    }
+
+    private void PlayJumpParticles(bool onGround)
+    {
+        if (onGround)
+        {
+            groundJumpDirtPS.Play();
+            return;
+        }
+
+        airJumpDirtPS.Play();
+    }   
 }

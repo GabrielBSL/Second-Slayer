@@ -25,6 +25,7 @@ public class MainMenuInterface : MonoBehaviour
     [SerializeField] private RectTransform rectCanvas;
 
     private float m_TransitionImageIdlePosition;
+    private bool m_InTransition = false;
 
     private void Start()
     {
@@ -73,6 +74,12 @@ public class MainMenuInterface : MonoBehaviour
 
     public void AnimateTransition(bool goingOut = false, int levelIndex = 0)
     {
+        if (m_InTransition)
+        {
+            return;
+        }
+
+        m_InTransition = true;
         transitionImage.gameObject.SetActive(true);
 
         if (goingOut)
@@ -83,6 +90,7 @@ public class MainMenuInterface : MonoBehaviour
                 .setIgnoreTimeScale(true)
                 .setOnComplete(() => {
                     transitionImage.gameObject.SetActive(false);
+                    m_InTransition = false;
                 });
         }
         else
@@ -92,11 +100,12 @@ public class MainMenuInterface : MonoBehaviour
                 .setEaseOutSine()
                 .setIgnoreTimeScale(true)
                 .setOnComplete(() => {
-                    if(levelIndex == -1)
+                    m_InTransition = false;
+                    if (levelIndex == -1)
                     {
                         Application.Quit();
+                        return;
                     }
-
                     SceneManager.LoadScene(levelIndex);
                 });
         }

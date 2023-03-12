@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 7a35bf3d82541d748820e89eb853d67d
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - ELNATH
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 8184c377d241c5848a489ff186b9f45c, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

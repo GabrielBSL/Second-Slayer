@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
+using System;
 
 namespace NGarden.Interface
 {
@@ -17,7 +18,9 @@ namespace NGarden.Interface
 
         private void Awake()
         {
-            pointsText.text = "Time - " + Mathf.FloorToInt(GameController.Instance.TotalTime);
+            TimeSpan timeSpan = TimeSpan.FromSeconds(GameController.Instance.TotalTime);
+            pointsText.text = "Time: " + timeSpan.ToString(@"mm\:ss\.fff");
+
             SceneManager.MoveGameObjectToScene(GameController.Instance.gameObject, SceneManager.GetActiveScene());
 
             SetTransitionImageSize();

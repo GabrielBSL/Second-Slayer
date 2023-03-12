@@ -301,6 +301,8 @@ public class PlayerMovement : MonoBehaviour
         //Reseta o booleano do coyote time do abismo
         onGoingOffGround.condition = false;
         AudioManager.instance.PlaySFX("Player_Jump");
+        controller.onJump?.Invoke(onGround.condition);
+
         float timePassed = 0;
 
         //Inicia o loop que modifica a velocidade vertical do jogador pelo valor pré-determinada pelo jogador

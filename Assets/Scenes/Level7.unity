@@ -14224,6 +14224,10 @@ PrefabInstance:
       propertyPath: m_Offset.y
       value: 7.4573693
       objectReference: {fileID: 0}
+    - target: {fileID: 2907649130296730493, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
+      propertyPath: InitialModule.startLifetime.scalar
+      value: 3.5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
 --- !u!1 &519420028
@@ -14403,6 +14407,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2907649130296730493, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
+      propertyPath: InitialModule.startLifetime.scalar
+      value: 3.5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
 --- !u!1 &1122777853
@@ -14452,7 +14460,7 @@ CompositeCollider2D:
   m_Enabled: 1
   m_Density: 1
   m_Material: {fileID: 0}
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
@@ -15893,6 +15901,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2907649130296730493, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
+      propertyPath: InitialModule.startLifetime.scalar
+      value: 3.5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
 --- !u!1001 &1373753874
@@ -16185,6 +16197,10 @@ PrefabInstance:
     - target: {fileID: 108975779786434916, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2907649130296730493, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}
+      propertyPath: InitialModule.startLifetime.scalar
+      value: 3.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7d799816676bcb342bab5b6311a25cd4, type: 3}

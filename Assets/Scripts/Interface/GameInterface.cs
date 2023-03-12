@@ -8,6 +8,8 @@ using UnityEngine.UI;
 
 public class GameInterface : MonoBehaviour
 {
+    public static GameInterface Instance;
+
     [Header("HUD")]
     [SerializeField] private TextMeshProUGUI timeText;
 
@@ -31,10 +33,17 @@ public class GameInterface : MonoBehaviour
     [SerializeField] private RectTransform transitionImage;
     [SerializeField] private RectTransform rectCanvas;
 
+    [Header("StageCompletion")]
+    [SerializeField] private TextMeshProUGUI stageTimeText;
+
     private float m_TransitionImageIdlePosition;
+
+    public bool StartStageOnSceneTransitionEnd { get; set; } = true;
 
     private void Start()
     {
+        Instance = this;
+
         SFXButtonImage.sprite = AudioManager.instance.SFXVolume == 1 ? audioSprite : muteSprite;
         MusicButtonImage.sprite = AudioManager.instance.MusicVolume == 1 ? audioSprite : muteSprite;
 
@@ -58,8 +67,11 @@ public class GameInterface : MonoBehaviour
         timeText.color = value <= 3 ? Color.red : Color.white;
     }
 
-    public void OpenStageCompletePanel()
+    public void OpenStageCompletePanel(float totalStageTime)
     {
+        TimeSpan timeSpan = TimeSpan.FromSeconds(totalStageTime);
+        stageTimeText.text = "Time: " + timeSpan.ToString(@"mm\:ss\.fff");
+
         bgCanvasGroup.LeanAlpha(1, bgAlphaTransition).setIgnoreTimeScale(true);
         levelCompleteCanvas.gameObject.SetActive(true);
     }
@@ -78,6 +90,11 @@ public class GameInterface : MonoBehaviour
 
     public void PauseGame()
     {
+        if (GameController.Instance.Paused)
+        {
+            return;
+        }
+
         bgCanvasGroup.LeanAlpha(1, bgAlphaTransition).setIgnoreTimeScale(true);
 
         GameController.Instance.PauseGame(true);
@@ -120,7 +137,10 @@ public class GameInterface : MonoBehaviour
                 .setIgnoreTimeScale(true)
                 .setOnComplete(() => {
                     transitionImage.gameObject.SetActive(false);
-                    GameController.Instance.StartStage();
+                    if (StartStageOnSceneTransitionEnd)
+                    {
+                        GameController.Instance.StartStage();
+                    }
                 });
         }
         else

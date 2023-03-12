@@ -140,9 +140,9 @@ TextureImporter:
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape:
-      - - {x: -65, y: -55}
-        - {x: -65, y: 55}
-        - {x: 65, y: 0}
+      - - {x: -55, y: -45}
+        - {x: -55, y: 45}
+        - {x: 35, y: 0}
       tessellationDetail: 0
       bones: []
       spriteID: b6270fb1ee2e681498ada2b47e8db7ef

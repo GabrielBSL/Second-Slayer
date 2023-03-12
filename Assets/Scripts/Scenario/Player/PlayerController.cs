@@ -19,7 +19,7 @@ public class PlayerController : MonoBehaviour
     public bool LockInputs = true;
     public bool IsAlive { get; private set; } = true;
 
-    private Rigidbody2D rigidbody2D;
+    private Rigidbody2D rb2D;
     private BoxCollider2D boxCollider2D;
     private Animator animator;
     private PlayerMovement playerMovement;
@@ -37,8 +37,8 @@ public class PlayerController : MonoBehaviour
 
     public Rigidbody2D Rigidbody2D
     {
-        get => rigidbody2D;
-        private set => rigidbody2D = value;
+        get => rb2D;
+        private set => rb2D = value;
     }
 
     public Animator Animator
@@ -73,12 +73,17 @@ public class PlayerController : MonoBehaviour
 
     #endregion
 
+    //True: ground jump, false: air jump
+    public Action<bool> onJump;
+
     public Vector2 MovementBuffer { get; private set; }
 
     private void Awake()
     {
+        SetPlayerLock(true);
+
         //Salva os componentes do personagens, para futuro acesso por outras classes.
-        TryGetComponent(out rigidbody2D);
+        TryGetComponent(out rb2D);
         TryGetComponent(out boxCollider2D);
         TryGetComponent(out animator);
 
@@ -103,12 +108,14 @@ public class PlayerController : MonoBehaviour
         playerInputs.Player.Dash.performed += _ => ReceiveInput(NotifyDashInput(true));
         playerInputs.Player.Attack.performed += _ => ReceiveInput(NotifyAttackInput(true));
         playerInputs.Player.Ranged.performed += _ => ReceiveInput(NotifyRangedInput(true));
+
+        playerInputs.Player.Start.performed += _ => ReceiveInput(NotifyStartInput(true));
+        playerInputs.Player.Restart.performed += _ => ReceiveInput(NotifyRestartStage(true));
     }
 
     private void OnEnable()
     {
         playerInputs.Enable();
-
         onPlayerHit += GameController.Instance.PlayerHitted;
         onPlayerDash += GameController.Instance.ReceiveDashConfirmation;
 
@@ -144,7 +151,7 @@ public class PlayerController : MonoBehaviour
 
     private void ReceiveInput(IEnumerator inputAction)
     {
-        if (LockInputs)
+        if (LockInputs || !isActiveAndEnabled)
         {
             return;
         }
@@ -190,6 +197,20 @@ public class PlayerController : MonoBehaviour
         AudioManager.instance.PlaySFX("Arrow_Shot");
         playerAnimation.PlayIndependAnimation("Player_Range");
         GameController.Instance.PlayerInputCallback();
+        yield break;
+    }
+
+    private IEnumerator NotifyStartInput(bool callbackContext)
+    {
+        GameInterface.Instance.PauseGame();
+
+        yield break;
+    }
+
+    private IEnumerator NotifyRestartStage(bool callbackContext)
+    {
+        GameController.Instance.LoadSceneByIndex(0);
+
         yield break;
     }
 
@@ -244,9 +265,9 @@ public class PlayerController : MonoBehaviour
     {
         LockInputs = true;
         playerMovement.Lock = true;
-        rigidbody2D.velocity = Vector2.zero;
+        rb2D.velocity = Vector2.zero;
         playerMovement.ClearActions();
-        rigidbody2D.isKinematic = true;
+        rb2D.isKinematic = true;
     }
 
     //Animation Call
@@ -255,7 +276,7 @@ public class PlayerController : MonoBehaviour
         playerMovement.Lock = false;
         PlayerAnimation.SetCommonAnimationCycle();
         LockInputs = false;
-        rigidbody2D.isKinematic = false;
+        rb2D.isKinematic = false;
     }
 
     public void SetPlayerLock(bool value)
