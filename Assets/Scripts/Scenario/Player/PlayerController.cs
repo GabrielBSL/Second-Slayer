@@ -162,6 +162,7 @@ public class PlayerController : MonoBehaviour
     {
         //Passa a informação da direção horizontal para o componente de movimentação
         playerMovement.ReceiveDirectionalInput(direction);
+        GameController.Instance.PlayerInputCallback();
         yield break;
     }
 
