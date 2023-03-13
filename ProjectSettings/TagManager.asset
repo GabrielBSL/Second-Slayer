@@ -50,6 +50,9 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Player
+    uniqueID: 3622705633
+    locked: 0
   - name: Particle
     uniqueID: 1226298349
     locked: 0
