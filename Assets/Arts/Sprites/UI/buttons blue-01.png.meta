@@ -1,0 +1,3070 @@
+fileFormatVersion: 2
+guid: 493420bae5214e54da2859eb6aa4a8d5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: buttons blue-01_0
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 6294
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31bb142c85e57f42a71b21fd4299d17
+      internalID: 1233827600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_1
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 6289
+        width: 433
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715a257ddbbb4ab42a82706a362b1d7a
+      internalID: 236343023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_2
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 6289
+        width: 433
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03d76e2412ea5a44d8809bdd57d80b7d
+      internalID: 99148709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_3
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 6289
+        width: 433
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc9ccb57e85bb5c409a0ad927eb5f843
+      internalID: 1793555586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_4
+      rect:
+        serializedVersion: 2
+        x: 2874
+        y: 6289
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf8de6da97964d44a9f676e77155082
+      internalID: -1009981423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_5
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 6182
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fe4a97bafdceb47aa2ab850c736c80
+      internalID: 1285361057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_6
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 6182
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218e8a68c65f0874381528d1d11e130a
+      internalID: 1586422388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_7
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 6182
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd4d0d56045cd74d9b675c36550c1ef
+      internalID: -596188302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_8
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 6182
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efcd161999cf3254b8601799d729b5f3
+      internalID: 2046279525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_9
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 6182
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b214a26736a3e7a4d8b9028a4cdcfc94
+      internalID: -516354087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_10
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 6202
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ead2e7ae4339442a6c364713837ad7
+      internalID: 1570883172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_11
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 6202
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a0a470921cfe7d41b50193f5c05199d
+      internalID: 210497189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_12
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 6202
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974fa3346ca2fdb4cbbbd9108f404e6e
+      internalID: 1964547207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_13
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 6202
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa2494d2a04d0e4e8ef36a9d88714fb
+      internalID: -1126604334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_14
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 6202
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eafb37108deb303428559b5b79c20918
+      internalID: -1668085197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_15
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 5607
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac3c59d740f8794690a30aa2ccef9dc
+      internalID: -646922620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_16
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 5607
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 603a652cd221613409b6c4f3e4865f6b
+      internalID: -825019419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_17
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 5607
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e8552cd5d78f64eb885b9c808bcfa3
+      internalID: -672167788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_18
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 5607
+        width: 433
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e0b805f7392ee44b93274f406cb102
+      internalID: -1024153235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_19
+      rect:
+        serializedVersion: 2
+        x: 2874
+        y: 5607
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69dc04d0c928c6a4bb5c17809884b16e
+      internalID: -1145068508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_20
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 5658
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c9e42b6ae21aef4a984686655d12410
+      internalID: 1782846221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_21
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 5658
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c9ebf6072b14d4db790724a87b94ed
+      internalID: 731227965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_22
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 5658
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e8041112223ab24d884a09dac32f73b
+      internalID: -1071048906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_23
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 5658
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c669226dd8ba35245934096888d189b5
+      internalID: -1990689920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_24
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 5658
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96281fd095f97664b8c2e716cc101094
+      internalID: -31455257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_25
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 5668
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 337e1daf16ccc4e46a46e628854ac8de
+      internalID: 1865714720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_26
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 5668
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f6ecb5b79551a42b9546a34df59173
+      internalID: 1669586190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_27
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 5668
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eaac307b6fe53f459ee8da9c2be6de2
+      internalID: 622134788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_28
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 5668
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e6a150989bd909408173ccab72c937a
+      internalID: -398325923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_29
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 5668
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57ebb6f5de81284191e0d9aef294b1d
+      internalID: 1768766381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_30
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 4910
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09149eea2e863f14aac4697d027e6cd7
+      internalID: -899904768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_31
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 4910
+        width: 433
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34510064fe877074c9ccb301cc3049a3
+      internalID: 218282408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_32
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 4910
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8388711b8ed2af34e8bee0e431d9b0be
+      internalID: 689846005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_33
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 4910
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8450fee3f0172348884457b3e9ada72
+      internalID: -1302238597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_34
+      rect:
+        serializedVersion: 2
+        x: 2874
+        y: 4910
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaddd083617c0334bb41ed9f665ff095
+      internalID: 20450777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_35
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 5129
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91214a6043205614881c7227430ac9de
+      internalID: -1174996987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_36
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 5129
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72165a3d99bc19c438a1b4bd4e1f1b1f
+      internalID: 2008165825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_37
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 5129
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5eebc0d6fbdec24689428feb3b00937
+      internalID: 2132698124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_38
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 5129
+        width: 392
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922ac77df97e5794b943cd514a598e14
+      internalID: -283982239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_39
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 5129
+        width: 392
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f45a58fc0f3ca48bfd20216bf0c279
+      internalID: -1459083273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_40
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 5134
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 772956fb3dd18b1418caf3db1fed315a
+      internalID: 2090562516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_41
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 5134
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdeebded64888c6428ad3bc80d3bc682
+      internalID: 1662711307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_42
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 5134
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c5c1dd8994dec4cba7c4779e4d0527
+      internalID: -816055051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_43
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 5134
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f21dc304b3151449bf7dd09b7339250
+      internalID: -1750769862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_44
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 5134
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 924b3509a3172214986bc9796ad5cab2
+      internalID: 1233367108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_45
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 4294
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e284ef4c064c648ae8122e7b7548d5
+      internalID: -321555645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_46
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 4294
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bddc7c77cb149a4e902b394ec21c118
+      internalID: 1670778783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_47
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 4294
+        width: 433
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30322e803590a144a223a38774c2a61
+      internalID: 1030140177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_48
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 4294
+        width: 433
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e1c234b12ad79d4693cb14c2aaedc72
+      internalID: -584497560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_49
+      rect:
+        serializedVersion: 2
+        x: 2930
+        y: 4294
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb9dcd012808c64389bb019c2107b25
+      internalID: 1107546192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_50
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 4605
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2650168d12fa8a94cb4635f5af9da76b
+      internalID: -691605059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_51
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 4605
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb5bfb55aa0472346a69cbb2b1995132
+      internalID: -1631645207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_52
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 4605
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f744a0ac7929f304c99cca14563f2a42
+      internalID: 1573963149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_53
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 4605
+        width: 392
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d5069d1828a3104d93a5c914f449398
+      internalID: 356998877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_54
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 4605
+        width: 392
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 596334cffedc4304db168844a8cb482e
+      internalID: 1067368853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_55
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 4605
+        width: 397
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4959d7a76fbc72449a84f5ded2f382c
+      internalID: -1936433359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_56
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 4605
+        width: 397
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e1c3622669cd4145a9294e6a271dd59
+      internalID: 841566722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_57
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 4605
+        width: 396
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79581a774caea784180c90b361d28120
+      internalID: -654046548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_58
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 4605
+        width: 396
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9305082f6d77758408646bbaa205b438
+      internalID: -305927807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_59
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 4605
+        width: 397
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e55735a029080345a1d7714b7b5a5dc
+      internalID: -1912875405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_60
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 3709
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891d64f0580b0484c8573b674f0d3445
+      internalID: 1198151525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_61
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 3709
+        width: 433
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263b49d4e48c7c240b0230595ea051c6
+      internalID: -1144517535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_62
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 3709
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9675496954d114f49b9b03b6f5df2d81
+      internalID: 1619458570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_63
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 3709
+        width: 433
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf6472f8d2b1e44f8c00d1dc6eae960
+      internalID: -2110114821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_64
+      rect:
+        serializedVersion: 2
+        x: 2920
+        y: 3709
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdbc3758da2671a49b9d6f8190d66016
+      internalID: 1548728109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_65
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 4081
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd4cdcd302079eb4ead1f60b5b43adac
+      internalID: -2108595440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_66
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 4081
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01906fdddd116aa4f863c184874b765a
+      internalID: 1524599574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_67
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 4081
+        width: 391
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b94bcc41d1c7874b8e3f6283bb4ac49
+      internalID: -1325808782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_68
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 4081
+        width: 392
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7451fa4254bd522488bb2cd35417183c
+      internalID: 1357762483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_69
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 4081
+        width: 392
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae8a792c13879d4d8614a816d6c627c
+      internalID: 819429083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_70
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 4070
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a251a67065ca17d4a9a144687eba636a
+      internalID: 1022280065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_71
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 4070
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92fe7f7b1bb37b94d917957d3eff20e8
+      internalID: -317741610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_72
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 4070
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31cc5268eab46394599d14426628de57
+      internalID: -755155530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_73
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 4070
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adfec29a45a99aa46952123c0afd86bf
+      internalID: 1573787800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_74
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 4070
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07c91ee5451a6174ba81bbf0b0d1138a
+      internalID: -1455385672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_75
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 3129
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28f8d812ec16384684eb6b1b5e94634
+      internalID: -795524616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_76
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 3129
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ddd9b1ff83db3488a41739b4468c92
+      internalID: 385489334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_77
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 3129
+        width: 433
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae5a20bb2b37b4f4694dad23bde8d224
+      internalID: -976371435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_78
+      rect:
+        serializedVersion: 2
+        x: 2330
+        y: 3129
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c9dc5a765a85904d9c90d07bbd7864c
+      internalID: 871611617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_79
+      rect:
+        serializedVersion: 2
+        x: 2925
+        y: 3129
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eae922d993816e439d626b627d7ac41
+      internalID: 34977635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_80
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 3556
+        width: 391
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59d7b464c1e6e294c89c1abdc03919ce
+      internalID: -449456659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_81
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 3556
+        width: 391
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f5b13a86854e3f49ba58d3b3d07b97c
+      internalID: -8579842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_82
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 3556
+        width: 391
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033937debf7937a4cbc6861253c6ab3f
+      internalID: -2054768606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_83
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 3556
+        width: 392
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c55bb4ce3ced14f94ac6a6db07405f
+      internalID: -1198606674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_84
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 3556
+        width: 392
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f57aedf848244149a6cbfc3b8251c70
+      internalID: -116475922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_85
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 3536
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a00491cafbfdd6c478522b570e6a098e
+      internalID: -1752097946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_86
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 3536
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b39ccef43073c9646b0f6d63b4a598e6
+      internalID: -902166279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_87
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 3536
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8235dfc99e9bd7342804e736eafd6bc4
+      internalID: 2010979213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_88
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 3536
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a90911b53f1bc224a9cddba7776b1191
+      internalID: 529304508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_89
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 3536
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62a98728caf15640b9d86de015477df
+      internalID: 546531822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_90
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 3032
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ced18e0a66367458128de61075be8a
+      internalID: -2003165334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_91
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 3032
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d4c672ce5c396144a9d07d024d1b80a
+      internalID: -1754145627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_92
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 3032
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f3a638f73ced246b7a3c951a6dcdbd
+      internalID: -1386731770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_93
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 3032
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 022a5e57491802f48b2cd5d8a253453d
+      internalID: -2000523706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_94
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 3032
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18faeee9a6b2c0a4b8bdeeed96ce31d8
+      internalID: 1087787545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_95
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 3002
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece19340bf956f44983aa0ee506447dd
+      internalID: 1715377317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_96
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 3002
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96b30cb8d6a1c164681d1341f2006206
+      internalID: 78102889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_97
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 3002
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0b4d5d11526a3e49922e6db3e0f4f43
+      internalID: 1392273881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_98
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 3002
+        width: 396
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9a767b3a77feb246a0529af03ed96a4
+      internalID: 582523051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_99
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 3002
+        width: 397
+        height: 397
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad41967f33d8d24081ab349275bbaca
+      internalID: 65958281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_100
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2544
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 069c0232355120a419849fc35b00572c
+      internalID: -1741062405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_101
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 2544
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 384c8a80020094e4cb96e3c98216e6df
+      internalID: 2085585555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_102
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 2544
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a64a96b043b87d249a579673784862f6
+      internalID: 82579596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_103
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 2544
+        width: 433
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a075a74ca1d274244b3da6c1fc651336
+      internalID: -1614019245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_104
+      rect:
+        serializedVersion: 2
+        x: 2920
+        y: 2544
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c95c72f97b738dd4d9f3ebc6eb47b1f2
+      internalID: -602525148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_105
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 2508
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b411d4a45275a4ba62d3d59fd208d3
+      internalID: 2001168894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_106
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 2508
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135752b1849827d4da5793f84309c5ff
+      internalID: 1568647000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_107
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 2508
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be7a858f5b7b55141bbe3b0aabdaa669
+      internalID: -1281926019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_108
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 2508
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2abecef966a3e848a2cf8fae67986b8
+      internalID: 1229428309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_109
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 2508
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f1c0faa34069147a9101ebadf57964
+      internalID: 718037461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_110
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 2468
+        width: 397
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f22a989ba9a252d478902b29f89a304a
+      internalID: 814047029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_111
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 2468
+        width: 397
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cce337d14a9f8449ad3a73a8a41b2bb
+      internalID: 999260132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_112
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 2468
+        width: 396
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2eafab5bcb2c5c4487bdc209ea2b4f4
+      internalID: 34769593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_113
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 2468
+        width: 396
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f242ccbc22cb149ad194da4e5376bd
+      internalID: 519393646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_114
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 2468
+        width: 397
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aa2824db5b3f304299c270682aa9a6d
+      internalID: -1340849118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_115
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 1959
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc70e1576c37886439a703a32a97e9f6
+      internalID: 238972690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_116
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1959
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89c3fab8b1e3b7c4bbfcaba60110ea6f
+      internalID: 549660508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_117
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1959
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4c087b0a406384f8d09f08347eea59
+      internalID: -1193842618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_118
+      rect:
+        serializedVersion: 2
+        x: 2324
+        y: 1959
+        width: 433
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d1a7505a8a0d24793289d8b8bd05b7
+      internalID: -550325585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_119
+      rect:
+        serializedVersion: 2
+        x: 2920
+        y: 1959
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f593734e32899541b00e32b5c2e1648
+      internalID: 640661851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_120
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 1984
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f48061fab7b868418e0a4f9d4c4900d
+      internalID: -1121294378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_121
+      rect:
+        serializedVersion: 2
+        x: 4451
+        y: 1984
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4a8d67ee200b2428b4b73cafa69dfd
+      internalID: 1778459537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_122
+      rect:
+        serializedVersion: 2
+        x: 5046
+        y: 1984
+        width: 391
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5688092c85cdb4887dfb3f1856ad7b
+      internalID: 1352756870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_123
+      rect:
+        serializedVersion: 2
+        x: 5641
+        y: 1984
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58f3af380d64b5498574da3d20929c9
+      internalID: 207309463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_124
+      rect:
+        serializedVersion: 2
+        x: 6236
+        y: 1984
+        width: 392
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786fa4a6eaa9fe3479da3f79a2e29d91
+      internalID: -687266556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_125
+      rect:
+        serializedVersion: 2
+        x: 7187
+        y: 1938
+        width: 397
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5cd6069808e01e4f896256b3d67ac3c
+      internalID: -58841063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_126
+      rect:
+        serializedVersion: 2
+        x: 7787
+        y: 1938
+        width: 397
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d73303db4a1d3c4c80756b908808ddc
+      internalID: 1481890807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_127
+      rect:
+        serializedVersion: 2
+        x: 8388
+        y: 1938
+        width: 396
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae407e342ac84e44b9e58014fbd7d3bf
+      internalID: 1871034144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_128
+      rect:
+        serializedVersion: 2
+        x: 8988
+        y: 1938
+        width: 396
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a982e6d54740cc4b9ea4ffe484fb04b
+      internalID: 331705678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_129
+      rect:
+        serializedVersion: 2
+        x: 9588
+        y: 1938
+        width: 397
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9da890121b088f48b7c2c66b353a708
+      internalID: 1129869962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_130
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 1450
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f8d703ef46ae349ab16bcd1442b043
+      internalID: -569430893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_131
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1450
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ca26d084e42f04785c7b198cb3afcd
+      internalID: -637368390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_132
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 1450
+        width: 432
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15e0dff6cbaff0841924ab914f5649f1
+      internalID: -557473672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons blue-01_133
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 1450
+        width: 433
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30767fe5dbe85a347becf2950495df12
+      internalID: 611355489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      buttons blue-01_35: -1174996987
+      buttons blue-01_29: 1768766381
+      buttons blue-01_9: -516354087
+      buttons blue-01_59: -1912875405
+      buttons blue-01_91: -1754145627
+      buttons blue-01_90: -2003165334
+      buttons blue-01_10: 1570883172
+      buttons blue-01_87: 2010979213
+      buttons blue-01_53: 356998877
+      buttons blue-01_26: 1669586190
+      buttons blue-01_54: 1067368853
+      buttons blue-01_112: 34769593
+      buttons blue-01_70: 1022280065
+      buttons blue-01_133: 611355489
+      buttons blue-01_71: -317741610
+      buttons blue-01_114: -1340849118
+      buttons blue-01_93: -2000523706
+      buttons blue-01_105: 2001168894
+      buttons blue-01_51: -1631645207
+      buttons blue-01_108: 1229428309
+      buttons blue-01_6: 1586422388
+      buttons blue-01_119: 640661851
+      buttons blue-01_109: 718037461
+      buttons blue-01_14: -1668085197
+      buttons blue-01_63: -2110114821
+      buttons blue-01_50: -691605059
+      buttons blue-01_104: -602525148
+      buttons blue-01_125: -58841063
+      buttons blue-01_81: -8579842
+      buttons blue-01_31: 218282408
+      buttons blue-01_85: -1752097946
+      buttons blue-01_99: 65958281
+      buttons blue-01_82: -2054768606
+      buttons blue-01_24: -31455257
+      buttons blue-01_124: -687266556
+      buttons blue-01_80: -449456659
+      buttons blue-01_95: 1715377317
+      buttons blue-01_88: 529304508
+      buttons blue-01_2: 99148709
+      buttons blue-01_7: -596188302
+      buttons blue-01_33: -1302238597
+      buttons blue-01_60: 1198151525
+      buttons blue-01_130: -569430893
+      buttons blue-01_25: 1865714720
+      buttons blue-01_19: -1145068508
+      buttons blue-01_16: -825019419
+      buttons blue-01_46: 1670778783
+      buttons blue-01_94: 1087787545
+      buttons blue-01_48: -584497560
+      buttons blue-01_28: -398325923
+      buttons blue-01_69: 819429083
+      buttons blue-01_98: 582523051
+      buttons blue-01_23: -1990689920
+      buttons blue-01_20: 1782846221
+      buttons blue-01_116: 549660508
+      buttons blue-01_78: 871611617
+      buttons blue-01_5: 1285361057
+      buttons blue-01_128: 331705678
+      buttons blue-01_92: -1386731770
+      buttons blue-01_67: -1325808782
+      buttons blue-01_74: -1455385672
+      buttons blue-01_38: -283982239
+      buttons blue-01_100: -1741062405
+      buttons blue-01_27: 622134788
+      buttons blue-01_52: 1573963149
+      buttons blue-01_1: 236343023
+      buttons blue-01_73: 1573787800
+      buttons blue-01_42: -816055051
+      buttons blue-01_0: 1233827600
+      buttons blue-01_12: 1964547207
+      buttons blue-01_84: -116475922
+      buttons blue-01_117: -1193842618
+      buttons blue-01_43: -1750769862
+      buttons blue-01_129: 1129869962
+      buttons blue-01_32: 689846005
+      buttons blue-01_58: -305927807
+      buttons blue-01_11: 210497189
+      buttons blue-01_83: -1198606674
+      buttons blue-01_86: -902166279
+      buttons blue-01_77: -976371435
+      buttons blue-01_97: 1392273881
+      buttons blue-01_49: 1107546192
+      buttons blue-01_131: -637368390
+      buttons blue-01_21: 731227965
+      buttons blue-01_96: 78102889
+      buttons blue-01_65: -2108595440
+      buttons blue-01_66: 1524599574
+      buttons blue-01_75: -795524616
+      buttons blue-01_89: 546531822
+      buttons blue-01_72: -755155530
+      buttons blue-01_126: 1481890807
+      buttons blue-01_110: 814047029
+      buttons blue-01_113: 519393646
+      buttons blue-01_8: 2046279525
+      buttons blue-01_13: -1126604334
+      buttons blue-01_17: -672167788
+      buttons blue-01_106: 1568647000
+      buttons blue-01_55: -1936433359
+      buttons blue-01_62: 1619458570
+      buttons blue-01_120: -1121294378
+      buttons blue-01_4: -1009981423
+      buttons blue-01_118: -550325585
+      buttons blue-01_101: 2085585555
+      buttons blue-01_44: 1233367108
+      buttons blue-01_34: 20450777
+      buttons blue-01_56: 841566722
+      buttons blue-01_122: 1352756870
+      buttons blue-01_15: -646922620
+      buttons blue-01_79: 34977635
+      buttons blue-01_107: -1281926019
+      buttons blue-01_45: -321555645
+      buttons blue-01_121: 1778459537
+      buttons blue-01_47: 1030140177
+      buttons blue-01_127: 1871034144
+      buttons blue-01_22: -1071048906
+      buttons blue-01_30: -899904768
+      buttons blue-01_39: -1459083273
+      buttons blue-01_3: 1793555586
+      buttons blue-01_57: -654046548
+      buttons blue-01_68: 1357762483
+      buttons blue-01_64: 1548728109
+      buttons blue-01_18: -1024153235
+      buttons blue-01_41: 1662711307
+      buttons blue-01_61: -1144517535
+      buttons blue-01_37: 2132698124
+      buttons blue-01_76: 385489334
+      buttons blue-01_103: -1614019245
+      buttons blue-01_102: 82579596
+      buttons blue-01_123: 207309463
+      buttons blue-01_115: 238972690
+      buttons blue-01_36: 2008165825
+      buttons blue-01_111: 999260132
+      buttons blue-01_132: -557473672
+      buttons blue-01_40: 2090562516
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

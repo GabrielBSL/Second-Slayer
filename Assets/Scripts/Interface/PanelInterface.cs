@@ -1,15 +1,16 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class PanelInterface : MonoBehaviour
 {
     [SerializeField] private float transitionTime = .5f;
+    [SerializeField] private Button primaryButton;
 
     private CanvasGroup canvasGroup;
 
-    private float originalWidth;
-    private float originalHeight;
+    private Vector2 originalScale;
 
     private RectTransform rect;
 
@@ -20,32 +21,20 @@ public class PanelInterface : MonoBehaviour
         TryGetComponent(out rect);
         TryGetComponent(out canvasGroup);
 
-        originalWidth = rect.rect.width;
-        originalHeight = rect.rect.height;
+        originalScale = rect.localScale;
     }
 
     private void OnEnable()
     {
-        rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, 0);
-        rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 0);
+        primaryButton.Select();
+
+        rect.localScale = Vector2.zero;
 
         canvasGroup.interactable = false;
 
-        LeanTween.value(0, originalWidth, transitionTime)
+        rect.LeanScale(originalScale, transitionTime)
             .setIgnoreTimeScale(true)
             .setEaseOutCubic()
-            .setOnUpdate((float value) =>
-            {
-                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,value);
-            });
-
-        LeanTween.value(0, originalHeight, transitionTime)
-            .setIgnoreTimeScale(true)
-            .setEaseOutCubic()
-            .setOnUpdate((float value) =>
-            {
-                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical,value);
-            })
             .setOnComplete(() => {
                 canvasGroup.interactable = true;
             });
@@ -55,27 +44,15 @@ public class PanelInterface : MonoBehaviour
     {
         canvasGroup.interactable = false;
 
-        LeanTween.value(originalWidth, 0, transitionTime)
+        rect.LeanScale(Vector2.zero, transitionTime)
             .setIgnoreTimeScale(true)
             .setEaseOutCubic()
-            .setOnUpdate((float value) =>
-            {
-                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, value);
-            });
-
-        LeanTween.value(originalHeight, 0, transitionTime)
-            .setEaseOutCubic()
-            .setIgnoreTimeScale(true)
-            .setOnUpdate((float value) =>
-            {
-                rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, value);
-            })
             .setOnComplete(() => {
-                if (unpauseAfter)
-                {
-                    GameController.Instance.PauseGame(false);
-                }
-                gameObject.SetActive(false);
-            });
+                 if (unpauseAfter)
+                 {
+                     GameController.Instance.PauseGame(false);
+                 }
+                 gameObject.SetActive(false);
+             });
     }
 }

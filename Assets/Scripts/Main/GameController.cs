@@ -17,8 +17,9 @@ public class GameController : MonoBehaviour
     private GameInterface gameInterface;
 
     private int TargetsRemaing;
-    private float timeRemaing;
     private int timeRemaingInt;
+    private float timeRemaing;
+    private float totalStageTime;
 
     private bool countdownStarted;
     public Action onStageStart;
@@ -27,6 +28,10 @@ public class GameController : MonoBehaviour
 
     public float TotalTime { get; private set; }
     public bool CanCountdown { get; set; } = true;
+    public bool Paused { get; private set; } = false;
+
+    private bool stageStarted = false;
+    private bool toResetCurrentStageTime;
 
     private void Awake()
     {
@@ -40,6 +45,7 @@ public class GameController : MonoBehaviour
         DontDestroyOnLoad(gameObject);
         TargetsRemaing = 0;
         TotalTime = 0;
+        totalStageTime = 0;
         timeRemaing = 11;
         timeRemaingInt = 11;
         Player = FindObjectOfType<PlayerController>();
@@ -49,12 +55,18 @@ public class GameController : MonoBehaviour
 
     private void Update()
     {
-        if (!countdownStarted || !CanCountdown)
+        if (Paused || !stageStarted)
         {
             return;
         }
 
         TotalTime += Time.deltaTime;
+        totalStageTime += Time.deltaTime;
+
+        if (!countdownStarted || !CanCountdown)
+        {
+            return;
+        }
 
         timeRemaing = Mathf.Max(timeRemaing - Time.deltaTime, 0);
         int timeToInt = Mathf.FloorToInt(timeRemaing);
@@ -75,6 +87,7 @@ public class GameController : MonoBehaviour
 
     public void StartStage()
     {
+        stageStarted = true;
         onStageStart?.Invoke();
     }
 
@@ -98,11 +111,6 @@ public class GameController : MonoBehaviour
     public void PlayerHitted(float healthRatio)
     {
         onHealthUpdate?.Invoke(healthRatio);
-
-        if (healthRatio == 0)
-        {
-
-        }
     }
 
     public void ReceiveDashConfirmation(float timeToRecharge)
@@ -123,6 +131,7 @@ public class GameController : MonoBehaviour
 
     public void PauseGame(bool toPause)
     {
+        Paused = toPause;
         onPauseResume?.Invoke(toPause);
 
         Time.timeScale = toPause ? 0 : 1;
@@ -149,10 +158,12 @@ public class GameController : MonoBehaviour
         if (sceneContext == 0)
         {
             CurrentPonts = 0;
+            toResetCurrentStageTime = false;
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
         if (sceneContext == 1)
         {
+            toResetCurrentStageTime = true;
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
         }
         if (sceneContext == 2)
@@ -178,15 +189,19 @@ public class GameController : MonoBehaviour
 
         AudioManager.instance.PlaySFX("Stage_Complete");
         PauseGame(true);
-        gameInterface.OpenStageCompletePanel();
+        gameInterface.OpenStageCompletePanel(totalStageTime);
     }
 
     private void SetVariablesOnNewScene(Scene scene, LoadSceneMode loadSceneMode)
     {
+        totalStageTime = toResetCurrentStageTime ? 0 : totalStageTime;
+
         TargetsRemaing = 0;
         timeRemaing = 11;
         timeRemaingInt = 11;
         countdownStarted = false;
+        Paused = false;
+        stageStarted = false;
         Player = FindObjectOfType<PlayerController>();
         EnableActionSubscriptionsAndMusic();
         onPointsUpdate?.Invoke(CurrentPonts);
