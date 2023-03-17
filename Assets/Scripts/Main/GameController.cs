@@ -168,6 +168,7 @@ public class GameController : MonoBehaviour
         }
         if (sceneContext == 2)
         {
+            SceneManager.MoveGameObjectToScene(gameObject, SceneManager.GetActiveScene());
             SceneManager.LoadScene(0);
         }
     }

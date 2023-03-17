@@ -28,8 +28,6 @@ namespace NGarden.Interface
                 pointsText.text = "Tempo: " + timeSpan.ToString(@"mm\:ss\.fff");
             }
 
-            SceneManager.MoveGameObjectToScene(GameController.Instance.gameObject, SceneManager.GetActiveScene());
-
             SetTransitionImageSize();
             AnimateTransition(true);
         }
@@ -73,7 +71,7 @@ namespace NGarden.Interface
                     .setEaseOutSine()
                     .setIgnoreTimeScale(true)
                     .setOnComplete(() => {
-                        SceneManager.LoadScene(0);
+                        GameController.Instance.LoadSceneByIndex(2);
                     });
             }
         }
