@@ -13808,7 +13808,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Time starts when you do any action
+  m_text: Contador inicia ao fazer qualquer acao
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -14424,7 +14424,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Destroy the target before the time runs out
+  m_text: Destrua os alvos antes que o tempo acabe!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}

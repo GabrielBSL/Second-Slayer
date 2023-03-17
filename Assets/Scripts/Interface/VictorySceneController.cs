@@ -18,10 +18,22 @@ namespace NGarden.Interface
 
         private void Awake()
         {
-            TimeSpan timeSpan = TimeSpan.FromSeconds(GameController.Instance.TotalTime);
-            pointsText.text = "Time: " + timeSpan.ToString(@"mm\:ss\.fff");
+            if(GameController.Instance != null)
+            {
+                TimeSpan timeSpan = TimeSpan.FromSeconds(GameController.Instance.TotalTime);
 
-            SceneManager.MoveGameObjectToScene(GameController.Instance.gameObject, SceneManager.GetActiveScene());
+                if (GameController.Instance.TotalTime > 3600)
+                {
+                    pointsText.text = "Tempo: " + timeSpan.ToString(@"hh\:mm\:ss\.fff");
+                }
+                else
+                {
+                    pointsText.text = "Tempo: " + timeSpan.ToString(@"mm\:ss\.fff");
+                }
+
+                SceneManager.MoveGameObjectToScene(GameController.Instance.gameObject, SceneManager.GetActiveScene());
+
+            }
 
             SetTransitionImageSize();
             AnimateTransition(true);

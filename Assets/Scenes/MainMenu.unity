@@ -240,7 +240,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Font\n\tElnath by usman_dxsign"
+  m_text: "Fonte\n\tElnath by usman_dxsign"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -738,7 +738,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Config
+  m_text: CONFIG
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -873,9 +873,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Yes
-
-'
+  m_text: Sim
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -1048,7 +1046,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: No
+  m_text: Nao
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -1327,7 +1325,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Configurations
+  m_text: Configuracoes
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -1462,7 +1460,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Music
+  m_text: Musica
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -1775,7 +1773,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "User Interface\n\tSungraphica"
+  m_text: "Interface de usuario\n\tSungraphica"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -1975,7 +1973,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Credits
+  m_text: CrEDITOS
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -2002,7 +2000,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 44.3
+  m_fontSize: 42.85
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2207,7 +2205,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Target sprite and Game Logo\n\tMatheus Facanha"
+  m_text: "Sprite do alvo e logo do jogo\n\tMatheus Facanha"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -2508,7 +2506,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "SFX\n\tDusty Room"
+  m_text: "Efeitos Sonoros\n\tDusty Room"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -2664,7 +2662,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Arrow sprite\n\tArydian"
+  m_text: "Sprite da flecha\n\tArydian"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -2774,7 +2772,7 @@ RectTransform:
   m_Father: {fileID: 1747331394}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.7642339}
+  m_AnchorMin: {x: 0, y: 0.7720819}
   m_AnchorMax: {x: 1, y: 0.9999999}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 20}
@@ -3159,7 +3157,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Character design\n\tBDragon1727"
+  m_text: "Design de personagem\n\tBDragon1727"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -3294,7 +3292,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Quit?
+  m_text: Sair do jogo?
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -3624,7 +3622,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Credits
+  m_text: 'Creditos
 
 '
   m_isRightToLeft: 0
@@ -11861,7 +11859,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Quit
+  m_text: Sair
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -12012,8 +12010,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 448, y: -1319.424}
-  m_SizeDelta: {x: 896, y: 109.64}
+  m_AnchoredPosition: {x: 448, y: -1343.084}
+  m_SizeDelta: {x: 896, y: 156.96}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1384759367
 MonoBehaviour:
@@ -12055,8 +12053,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Game developed as a postgraduate work in electronic games development at
-    the Amazonas State University.
+  m_text: Jogo desenvolvido como trabalho de pos-graduacao em desenvolvimento de
+    jogos eletronicos na Universidade do Estado do Amazonas.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -12297,7 +12295,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Start
+  m_text: JOGAR
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -12453,8 +12451,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Developers\n\tGabriel Barroso\n\tAlairton H. A da Silva\n\tJorge Daniel
-    O. Brito"
+  m_text: "Desenvolvedores\n\tGabriel Barroso\n\tAlairton H. A da Silva\n\tJorge
+    Daniel O. Brito"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -13086,8 +13084,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: GameInterface, Assembly-CSharp
+      - m_Target: {fileID: 1605545749}
+        m_TargetAssemblyTypeName: MainMenuInterface, Assembly-CSharp
         m_MethodName: ClickSound
         m_Mode: 1
         m_Arguments:
@@ -13098,7 +13096,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 1412321400}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -13466,7 +13464,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0.000113186325}
-  m_SizeDelta: {x: 0, y: 1374.244}
+  m_SizeDelta: {x: 0, y: 1421.564}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1679812453
 MonoBehaviour:
@@ -13743,7 +13741,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Music\n\tVertex Studio"
+  m_text: "Musica\n\tVertex Studio"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -14137,7 +14135,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Documentation\n\tClairon Lima Pinheiro\n\tJhenifer Christ"
+  m_text: "Documentacao\n\tClairon Lima Pinheiro\n\tJhenifer Christ"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -14857,7 +14855,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 694364369}
   m_Direction: 2
   m_Value: 0.9999999
-  m_Size: 0.235766
+  m_Size: 0.22791798
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:

@@ -70,7 +70,15 @@ public class GameInterface : MonoBehaviour
     public void OpenStageCompletePanel(float totalStageTime)
     {
         TimeSpan timeSpan = TimeSpan.FromSeconds(totalStageTime);
-        stageTimeText.text = "Time: " + timeSpan.ToString(@"mm\:ss\.fff");
+
+        if(totalStageTime > 3600)
+        {
+            stageTimeText.text = "Tempo: " + timeSpan.ToString(@"hh\:mm\:ss\.fff");
+        }
+        else
+        {
+            stageTimeText.text = "Tempo: " + timeSpan.ToString(@"mm\:ss\.fff");
+        }
 
         bgCanvasGroup.LeanAlpha(1, bgAlphaTransition).setIgnoreTimeScale(true);
         levelCompleteCanvas.gameObject.SetActive(true);

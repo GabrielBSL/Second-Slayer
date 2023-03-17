@@ -12292,8 +12292,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 2.1104002, y: -1.0149999}
-  m_SizeDelta: {x: 104.147, y: 39.9803}
+  m_AnchoredPosition: {x: 1.5288, y: -1.0149999}
+  m_SizeDelta: {x: 115.7792, y: 39.9803}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &161712291
 GameObject:
@@ -14155,7 +14155,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Move\n - arrow keys (Keyboard)\n - d-pad (Controller)\n - left stick (Controller)"
+  m_text: "Movimentacao\n - setas (Teclado)\n - d-pad (Controle)\n - joystick esquerdo
+    (Controle)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -14182,8 +14183,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 4.76
-  m_fontSizeBase: 4.76
+  m_fontSize: 4.4
+  m_fontSizeBase: 4.4
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 1
@@ -14652,7 +14653,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Dash\n - left shift (Keyboard)\n - L2 (Controller)"
+  m_text: "Dash\n - shift esquerdo (Teclado)\n - L2 (Controle)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -14679,8 +14680,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 4.76
-  m_fontSizeBase: 4.76
+  m_fontSize: 4.6
+  m_fontSizeBase: 4.6
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 1
@@ -15084,7 +15085,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Restart stage\n - ESC (Keyboard)\n - Select (Controller)"
+  m_text: "Reiniciar fase\n - ESC (Teclado)\n - Select (Controle)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -15266,8 +15267,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Jump\n - space (Keyboard)\n - south button (Controller)\nHold button to
-    jump higher\nYou can double (and triple) jump!"
+  m_text: "Pulo\n - espaco (Teclado)\n - botao sul (Controle)\n\nSegure o botao para
+    pular mais alto\nVoce pode dar ate um pulo triplo"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -15402,7 +15403,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Melee attack\n - D (Keyboard)\n - east button (Controller)"
+  m_text: "Espada\n - D (Teclado)\n - botao leste (Controle)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -15747,7 +15748,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Range attack\n - S (Keyboard)\n - north button (Controller)"
+  m_text: "Flecha\n - S (Teclado)\n - botao norte (Controle)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
@@ -15882,7 +15883,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Pause game\n - Enter (Keyboard)\n - Start (Controller)"
+  m_text: "Pausar jogo\n - Enter (Teclado)\n - Start (Controle)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
   m_sharedMaterial: {fileID: -2828637776100389969, guid: 1564806078e6ad644929eb95a8f83342, type: 2}
